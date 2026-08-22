@@ -5,7 +5,7 @@ Instructions to set up the project locally.
 # Clone the repository
 
 # Navigate to the project directory
-cd amazon-ml-challenge-2024
+cd amazon-ml-challenge
 
 # Install required dependencies
 pip install -r requirements.txt
